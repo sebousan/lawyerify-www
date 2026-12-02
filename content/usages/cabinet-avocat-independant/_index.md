@@ -14,7 +14,7 @@ hero:
   title: Cabinet d’avocat indépendant
   text: Valorisez votre activité d’avocat avec un site internet professionnel, moderne et sur mesure.
   image:
-    src: https://res.cloudinary.com/uncinq/image/upload/v1758116668/267.Graduating_qiqwxp.svg
+    src: https://res.cloudinary.com/uncinq/image/upload/v1758116906/403.Lawyer_h8jf76.svg
 blocks:
   - type: video
     heading:
@@ -45,7 +45,7 @@ blocks:
     items:
       - title: Votre parcours et contact
         text: Présentez votre formation juridique, votre expérience professionnelle et vos coordonnées complètes (adresse du cabinet, téléphone, email) pour faciliter la prise de contact par vos clients potentiels.
-        icon: user-plus
+        icon: user-pen
       - title: Compétences et expertises
         text: Mettez en avant vos domaines de spécialisation juridique (droit de la famille, droit du travail, droit pénal, droit des affaires...) pour être facilement identifié par les clients recherchant votre expertise.
         icon: graduation-cap
@@ -71,7 +71,7 @@ blocks:
       text: La création de site internet pour avocat inclut un éditeur intuitif pour gérer votre contenu juridique sans compétences techniques.
     figure:
       screenshot: true
-      src: https://res.cloudinary.com/uncinq/image/upload/v1759313657/admin-independant_jeypik.png
+      src: https://res.cloudinary.com/uncinq/image/upload/v1796221898/admin-independant_r76kos.png
       legend: Page d’accueil de votre éditeur de contenu
   - type: informations
     heading:

@@ -16,14 +16,14 @@ hero:
 
 La solution vous permet de créer votre cabinet mais aussi d’en créer plusieurs si nécessaire. Vous pourrez ainsi présenter clairement tous les informations nécessaires et les contacts pour vous joindre.
 
-{{< figure src="https://res.cloudinary.com/uncinq/image/upload/v1759313616/admin-cabinets_oqtmgw.png" legend="Dashboard des cabinets" >}}
+{{< figure screenshot=true src="https://res.cloudinary.com/uncinq/image/upload/v1796219689/admin-cabinets_wt4cpq.png" legend="Tableau de bord des cabinets" >}}
 
 ### Information générales
 
 Titre, description, image par défaut, contenu…\
 Voir ci-après le détail de l'édition de l’adresse et du contact.
 
-{{< figure src="https://res.cloudinary.com/uncinq/image/upload/v1759313614/admin-cabinet_rni4wy.png" legend="Edition d’un cabinet" >}}
+{{< figure screenshot=true src="https://res.cloudinary.com/uncinq/image/upload/v1796219689/admin-cabinet_zk1xpl.png" legend="Édition d’un cabinet" >}}
 
 ### Adresse
 
@@ -34,16 +34,15 @@ L’adresse postale en détail :
 - Ville
 - Pays
 
-{{< figure src="https://res.cloudinary.com/uncinq/image/upload/v1759310737/admin-address_ys1vfr.png" >}}
+{{< figure screenshot=true src="https://res.cloudinary.com/uncinq/image/upload/v1796219698/admin-address_xlpei6.png" >}}
 
 ### Contact
 
-Vous pouvez ajouter différents types de contact pour votre cabinet, actuellement les champs de saisis possibles sont :
+Vous pouvez ajouter différents types de contact pour votre cabinet, voici les champs disponibles :
 
-- Email
+- E-mail
 - Numéro de téléphone
 - Numéro de fax
-- Lien Linkedin
-- Nom d’utlisateur Twitter
+- Réseaux sociaux (LinkedIn, X, Instagram, YouTube, Facebook…)
 
-{{< figure src="https://res.cloudinary.com/uncinq/image/upload/v1759310747/admin-contact_azyvf7.png" >}}
+{{< figure screenshot=true src="https://res.cloudinary.com/uncinq/image/upload/v1796219688/admin-contact-place_hpnjg2.png" >}}

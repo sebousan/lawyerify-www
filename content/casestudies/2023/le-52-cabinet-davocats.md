@@ -7,12 +7,12 @@ description: Migration d’un site Wordpress vers Lawyerify
 seo:
   image: https://res.cloudinary.com/uncinq/image/upload/v1759149333/le52-share.png
 image:
-  src: https://res.cloudinary.com/uncinq/image/upload/v1759149332/le52-logo.svg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1796222664/logo-le52_netjus.svg
 hero:
   surtitle: Étude de cas
   title: Le 52, Migration d’un site Wordpress vers Lawyerify
   image:
-    src: https://res.cloudinary.com/uncinq/image/upload/v1759149332/le52-logo.svg
+    src: https://res.cloudinary.com/uncinq/image/upload/v1796222664/logo-le52_netjus.svg
 blocks:
   - type: paragraph
     title: Quelques mots sur le cabinet
@@ -328,6 +328,19 @@ blocks:
       text: Lawyerify
       image:
         src: https://res.cloudinary.com/uncinq/image/upload/v1758205367/sebastien-moulene_ft0yg7.jpg
+    ui:
+      theme: light
+
+  - type: figure
+    ui:
+      grid: medium
+      offset: center
+    figure:
+      src: https://res.cloudinary.com/uncinq/image/upload/v1758214373/le52-avocats_fgw5on.png
+      screenshot: true
+      alt: Capture d’écran de la page d’accueil du nouveau site Le 52
+      legend: Page d’accueil du nouveau site Le 52
+
   - type: cta
     heading:
       title: Bonne visite !

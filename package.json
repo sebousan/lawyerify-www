@@ -26,10 +26,7 @@
     "clean:all": "hugo mod clean --all",
     "tidy": "hugo mod tidy",
     "update": "hugo mod get -u",
-    "update:all": "yarn update && yarn tidy && yarn upgrade",
-    "cms": "yarn cms:decapcms",
-    "cms:decapcms": "npx decap-server",
-    "cms:netlifycms": "npx netlify-cms-proxy-server"
+    "update:all": "yarn update && yarn tidy && yarn upgrade"
   },
   "workspaces": [
     "packages/hugoautogen"

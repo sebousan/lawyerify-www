@@ -54,7 +54,7 @@ blocks:
             icon: badge-check
           - text: Hébergement du site Web
             icon: database-check
-          - text: Sécurisé maximale
+          - text: Sécurité maximale
             icon: shield-check
           - text: Responsive
             icon: smartphone
@@ -64,7 +64,7 @@ blocks:
             icon: person-standing
           - text: Conforme au RGPD
             icon: heart
-          - text: Eco-conçu
+          - text: Éco-conçu
             icon: tree-deciduous
           - text: Maintenance du site Web
             icon: rotate-cw-clock
@@ -92,7 +92,7 @@ blocks:
             icon: badge-check
           - text: Hébergement du site Web
             icon: database-check
-          - text: Sécurisé maximale
+          - text: Sécurité maximale
             icon: shield-check
           - text: Responsive
             icon: smartphone
@@ -102,7 +102,7 @@ blocks:
             icon: person-standing
           - text: Conforme au RGPD
             icon: heart
-          - text: Eco-conçu
+          - text: Éco-conçu
             icon: tree-deciduous
           - text: Maintenance du site Web
             icon: rotate-cw-clock
@@ -112,7 +112,7 @@ blocks:
             icon: check
           - text: Compétences et expertises
             icon: check
-          - text: Equipe
+          - text: Équipe
             icon: check
           - text: Pages
             icon: check
@@ -132,7 +132,7 @@ blocks:
             icon: badge-check
           - text: Hébergement du site Web
             icon: database-check
-          - text: Sécurisé maximale
+          - text: Sécurité maximale
             icon: shield-check
           - text: Responsive
             icon: smartphone
@@ -142,7 +142,7 @@ blocks:
             icon: person-standing
           - text: Conforme au RGPD
             icon: heart
-          - text: Eco-conçu
+          - text: Éco-conçu
             icon: tree-deciduous
           - text: Maintenance du site Web
             icon: rotate-cw-clock
@@ -154,7 +154,7 @@ blocks:
             icon: check
           - text: Compétences et expertises
             icon: check
-          - text: Equipe
+          - text: Équipe
             icon: check
           - text: Pages
             icon: check
@@ -168,7 +168,7 @@ blocks:
     heading:
       surtitle: Options
       title: Ajout de fonctionnalités
-      text: Toutes les options sont facturées **10€/mois**.
+      text: Toutes les options sont facturées **10 € HT par mois**.
     ui:
       column: 4
     items:

@@ -40,7 +40,9 @@
     --comparison-item-color-background: var(--color-background);
 
     /* Quotes stand upright, as the SASS blockquote did */
+    --quote-font-size: var(--font-size-fluid-lg);
     --quote-font-style: normal;
+    --quote-font-weight: var(--font-weight-light);
 
     /* The images of this site are line illustrations on a transparent ground
        or opaque screenshots: no placeholder grey behind them. */

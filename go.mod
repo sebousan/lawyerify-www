@@ -8,6 +8,8 @@ require (
 	github.com/hugolify/hugolify-theme-casestudies/v2 v2.3.0 // indirect
 	github.com/hugolify/hugolify-theme-design-system v0.0.0-20261126112927-22a4a862f5fe // indirect
 	github.com/hugolify/hugolify-theme-icons v1.9.0 // indirect
+	github.com/hugolify/hugolify-theme-icons-lucide v1.0.0 // indirect
+	github.com/hugolify/hugolify-theme-icons-simple-icons v1.0.0 // indirect
 	github.com/hugolify/hugolify-theme/v2 v2.83.0 // indirect
 	github.com/lucide-icons/lucide v0.265.1-0.20261202131853-112d063fbdd4 // indirect
 	github.com/midzer/tobii v3.2.1+incompatible // indirect

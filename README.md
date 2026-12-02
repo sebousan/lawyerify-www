@@ -23,7 +23,7 @@ Types supportés par le thème et l’admin
 ## Repositories
 * Template: [Hugo template](https://github.com/sebousan/hugo-template)
 * Theme: [Hugo theme](https://github.com/sebousan/hugo-theme)
-* Admin: [Hugo Netlify CMS template](https://github.com/sebousan/hugo-netlify-cms-template)
+* Admin: [Hugolify Admin](https://github.com/hugolify/hugolify-admin) (Sveltia CMS)
 
 ## Installation
 Pour cloner avec le template avec ses submodules

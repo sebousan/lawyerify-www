@@ -20,7 +20,7 @@ blocks:
       src: https://res.cloudinary.com/uncinq/image/upload/v1758116668/267.Graduating_qiqwxp.svg
     cta:
       text: En savoir plus
-      url: ./avocat-independant/
+      url: /usages/creation-site-internet-avocat-independant/
   - type: editorial
     ui:
       direction: ltr
@@ -30,15 +30,15 @@ blocks:
       src: https://res.cloudinary.com/uncinq/image/upload/v1758116609/194.High-Five_oww259.svg
     cta:
       text: En savoir plus
-      url: ./avocats-associes/
+      url: /usages/creation-site-internet-avocats-associes/
   - type: editorial
     ui:
       direction: rtl
     title: Cabinet d’avocats international
-    text: Présentez tous vos cabinets et vos équipes, votre actualié, vos parutions, en français ou en plusieurs langues.
+    text: Présentez tous vos cabinets et vos équipes, votre actualité, vos parutions, en français ou en plusieurs langues.
     image:
       src: https://res.cloudinary.com/uncinq/image/upload/v1758116887/386.Remote-Meeting_kjfdvr.svg
     cta:
       text: En savoir plus
-      url: ./cabinet-d-avocats-international/
+      url: /usages/creation-site-internet-cabinet-international-d-avocats/
 ---

@@ -79,7 +79,7 @@ blocks:
       text: La création de site internet pour cabinet d'avocats inclut un éditeur intuitif pour gérer votre contenu juridique sans compétences techniques.
     figure:
       screenshot: true
-      src: https://res.cloudinary.com/uncinq/image/upload/v1759313660/admin-multi-cabinets_g3zifm.png
+      src: https://res.cloudinary.com/uncinq/image/upload/v1796221898/admin-associes_uklkiq.png
       legend: Page d’accueil de votre éditeur de contenu
   
   - type: informations

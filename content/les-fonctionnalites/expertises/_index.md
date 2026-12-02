@@ -16,10 +16,10 @@ hero:
 
 La solution vous permet de créer l’ensemble des expertises de votre cabinet.
 
-{{< figure src="https://res.cloudinary.com/uncinq/image/upload/v1759313644/admin-expertises_bbm1gm.png" legend="Tableau de bord des expertises du cabinet" >}}
+{{< figure screenshot=true src="https://res.cloudinary.com/uncinq/image/upload/v1796219689/admin-expertises_p06zyl.png" legend="Tableau de bord des expertises du cabinet" >}}
 
 ## Éditer une fiche expertise
 
 Pour améliorer votre référencement ajouter une description et un contenu texte pertinent.
 
-{{< figure src="https://res.cloudinary.com/uncinq/image/upload/v1759313642/admin-expertise_lgxxry.png" legend="Tableau de bord d’une fiche expertise" >}}
+{{< figure screenshot=true src="https://res.cloudinary.com/uncinq/image/upload/v1796219689/admin-expertise_bvuhcx.png" legend="Tableau de bord d’une fiche expertise" >}}

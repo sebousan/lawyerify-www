@@ -24,7 +24,7 @@ brand:
   email: lawyerify@uncinq.dev
   url: lawyerify.io
   cms:
-    decap: https://res.cloudinary.com/uncinq/image/upload/v1759159232/screenshot-lawyerify-decapcms-home_effzes.png
+    sveltia: https://res.cloudinary.com/uncinq/image/upload/v1796221898/screenshot-lawyerify-sveltiacms-home_e9ruj8.png
   your:
     of: de votre cabinet
     to: à votre cabinet

@@ -8,6 +8,10 @@ github.com/hugolify/hugolify-theme-design-system v0.0.0-20261126112927-22a4a862f
 github.com/hugolify/hugolify-theme-design-system v0.0.0-20261126112927-22a4a862f5fe/go.mod h1:pmx1M5Ej9OhNx59jVsqRWhWHSv0JVx6U9txsqTWauTQ=
 github.com/hugolify/hugolify-theme-icons v1.9.0 h1:lhBYhKpvmF8yDjioEnEj/pRlvvO2tMgBY/5e/jm8vWs=
 github.com/hugolify/hugolify-theme-icons v1.9.0/go.mod h1:qH/RNcmaZI1oa+xoU2W2aGGG3d1b9JEAIT54jfA5ufs=
+github.com/hugolify/hugolify-theme-icons-lucide v1.0.0 h1:gacYtCz4lJIhjvK6f5gFKWhCpJy4JrCzkriD6LA0iyg=
+github.com/hugolify/hugolify-theme-icons-lucide v1.0.0/go.mod h1:nlTKWccuaiEJam2XEG+c3R749dyau1oo8rmVuQz2JsU=
+github.com/hugolify/hugolify-theme-icons-simple-icons v1.0.0 h1:0G+Ie3TdvgcU9o18ues/t/UGrhrs1DbQySix0rQjs00=
+github.com/hugolify/hugolify-theme-icons-simple-icons v1.0.0/go.mod h1:GGa+ioNHu0t+kINKvqekEtM9nGvycQwQlsRzM1JyCeg=
 github.com/hugolify/hugolify-theme/v2 v2.83.0 h1:sw1KU4K4Ha9qp15w502+f+OG5uNVSkZm5ur/FyfuI18=
 github.com/hugolify/hugolify-theme/v2 v2.83.0/go.mod h1:49bO1E1dltejQfsaP5EYB4dv7oOUDhyWWio9OWK9FAw=
 github.com/lucide-icons/lucide v0.265.1-0.20261202131853-112d063fbdd4 h1:kanN6/fKg4+FKivo1E6hhFpueKwDdfX04OkVt8HaJrc=

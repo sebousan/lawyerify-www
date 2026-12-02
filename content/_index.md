@@ -44,7 +44,7 @@ blocks:
         icon: search-check
       - title: Accessible à tous
         text: Rendez votre site Web accessible aux personnes handicapées.
-        icon: person-standing
+        icon: circle-person-arms-spread
       - title: Éco-conçu
         text: Un site Web conçu pour ne générer qu’une faible émission de carbone.
         icon: tree-deciduous
@@ -155,7 +155,7 @@ blocks:
       title: Un espace de gestion de contenu orienté métier
       text: Configuration sur mesure.
     figure:
-      src: https://res.cloudinary.com/uncinq/image/upload/v1759313660/admin-multi-cabinets_g3zifm.png
+      src: https://res.cloudinary.com/uncinq/image/upload/v1796221898/admin-multi-cabinets_ppjdhs.png
       alt: >-
         Espace d’administration Lawyerify : menu des contenus (pages,
         expertises, cabinets, personnes, actualités, parutions) et liste des

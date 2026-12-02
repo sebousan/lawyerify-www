@@ -79,7 +79,7 @@ blocks:
       text: La création de site internet pour cabinet international d'avocats inclut un éditeur multilingue intuitif pour gérer votre contenu sans frontières.
     figure:
       screenshot: true
-      src: https://res.cloudinary.com/uncinq/image/upload/v1759313660/admin-multi-cabinets_g3zifm.png
+      src: https://res.cloudinary.com/uncinq/image/upload/v1796221898/admin-multi-cabinets_ppjdhs.png
       legend: Page d’accueil de votre éditeur de contenu
   - type: informations
     heading:
