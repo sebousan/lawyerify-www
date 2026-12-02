@@ -5,8 +5,8 @@ title: Cabinet d’avocats associés
 url: usages/creation-site-internet-avocats-associes
 description: Vos domaines d’expertises et la présentation de votre cabinet ainsi que les différents membres.
 seo:
-  title: Création site internet pour cabinet d’avocats associés
-  description: Créer votre site internet professionnel pour cabinet d'avocats associés. Présentez votre équipe, vos expertises juridiques et vos coordonnées avec un site web moderne, sécurisé et facile à gérer.
+  title: Création site internet cabinet d’avocats associés
+  description: "Créez le site internet de votre cabinet d’avocats associés : présentation du cabinet, profil de chaque membre, expertises, actualités et parutions."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116609/194.High-Five_oww259.svg
 hero:
@@ -80,6 +80,8 @@ blocks:
     figure:
       screenshot: true
       src: https://res.cloudinary.com/uncinq/image/upload/v1796221898/admin-associes_uklkiq.png
+      alt: >-
+        Espace d’administration d’un site Lawyerify pour cabinet d’avocats associés : pages, personnes, statuts, expertises, actualités, parutions
       legend: Page d’accueil de votre éditeur de contenu
   
   - type: informations

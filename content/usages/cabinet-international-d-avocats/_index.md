@@ -5,8 +5,8 @@ title: Cabinet international d’avocats
 url: usages/creation-site-internet-cabinet-international-d-avocats
 description: Tous vos cabinets et vos équipes, votre actualité, vos parutions, en français ou en plusieurs langues.
 seo:
-  title: Création site internet pour cabinet international d’avocats
-  description: Créer votre site internet professionnel pour cabinet d'avocats international. Présentez vos différents cabinets, votre équipe multilingue et vos expertises mondiales avec un site web moderne et sécurisé.
+  title: Site internet pour cabinet d’avocats international
+  description: "Créez le site internet de votre cabinet d’avocats international : plusieurs bureaux, équipes, actualités et parutions, en français ou multilingue."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116887/386.Remote-Meeting_kjfdvr.svg
 hero:
@@ -80,6 +80,8 @@ blocks:
     figure:
       screenshot: true
       src: https://res.cloudinary.com/uncinq/image/upload/v1796221898/admin-multi-cabinets_ppjdhs.png
+      alt: >-
+        Espace d’administration d’un site Lawyerify multi-cabinets : pages, personnes, cabinets, expertises, actualités, parutions, menus et configuration
       legend: Page d’accueil de votre éditeur de contenu
   - type: informations
     heading:

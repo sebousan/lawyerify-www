@@ -5,8 +5,8 @@ title: Cabinet d’avocat indépendant
 url: usages/creation-site-internet-avocat-independant
 description: Une présentation claire de vous-même ainsi que votre ou vos domaines d’expertises.
 seo:
-  title: Création site internet pour cabinet avocat indépendant
-  description: Créer votre site internet professionnel d'avocat indépendant. Présentez vos expertises juridiques, votre parcours et vos coordonnées avec un site web moderne, sécurisé et facile à gérer. Solution clé en main pour développer votre visibilité en ligne.
+  title: Création site internet avocat indépendant
+  description: "Créez le site internet de votre cabinet d’avocat indépendant : parcours, expertises et coordonnées, avec un site rapide, sécurisé et facile à gérer."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116906/403.Lawyer_h8jf76.svg
 hero:
@@ -72,6 +72,8 @@ blocks:
     figure:
       screenshot: true
       src: https://res.cloudinary.com/uncinq/image/upload/v1796221898/admin-independant_r76kos.png
+      alt: >-
+        Espace d’administration d’un site Lawyerify pour avocat indépendant : pages, expertises, actualités, parutions, menus et configuration
       legend: Page d’accueil de votre éditeur de contenu
   - type: informations
     heading:

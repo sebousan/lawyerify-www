@@ -3,6 +3,9 @@ isPage: true
 draft: false
 title: Spécificités du cabinet
 description: Présentez les ventes immobilières dont le cabinet est responsable.
+seo:
+  title: "Publier des ventes immobilières aux enchères"
+  description: "Présentez les ventes immobilières dont votre cabinet a la charge : dates de visite, lieu de vente, galerie photos, PV et cahier des conditions."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116606/188.Buildings_yqccmw.svg
 hero:

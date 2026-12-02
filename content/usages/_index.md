@@ -3,6 +3,9 @@ isPage: true
 draft: false
 title: Usages
 description: Pour tous les professionnels exerçant dans le domaine du droit.
+seo:
+  title: "Usages : site internet pour cabinet d’avocats"
+  description: "Avocat indépendant, cabinet d’avocats associés ou cabinet international : trois packs Lawyerify adaptés à la taille de votre cabinet."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116906/403.Lawyer_h8jf76.svg
 hero:

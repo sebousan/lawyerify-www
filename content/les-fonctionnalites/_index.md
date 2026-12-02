@@ -3,6 +3,9 @@ isPage: true
 draft: false
 title: Les fonctionnalités
 description: 'Création du contenu : cabinets, personnes (avocats, collaborateurs…), expertises métier, actualités…'
+seo:
+  title: "Fonctionnalités d’un site internet d’avocat"
+  description: "Cabinets, équipe, expertises, actualités et parutions presse : toutes les fonctionnalités du site internet Lawyerify pour cabinets d’avocats."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116479/147.Multitasking_wqtjvy.svg
 hero:

@@ -5,10 +5,10 @@ Lawyerify permet aux avocats de disposer d'un site Web professionnel, performant
 
 ## Détails Techniques
 - **Framework** : Hugo (générateur de site statique)
-- **CMS** : Decap CMS (gestion de contenu simplifiée et orientée métier)
+- **CMS** : Sveltia CMS (gestion de contenu simplifiée et orientée métier, depuis un navigateur)
 - **Hébergement** : Netlify (CDN mondial, haute disponibilité)
 - **Eco-conception** : Faible émission de carbone, sans scripts inutiles
-- **Accessibilité** : Conformité RGAA4, score 100/100
+- **Accessibilité** : site conçu selon le RGAA (lien d'évitement, navigation au clavier), 100/100 en accessibilité sur Google PageSpeed pour les sites mesurés
 - **RGPD** : Privacy by Design, aucun cookie, données hébergées en Europe
 - **Thèmes** : 5 thèmes graphiques disponibles, design sur mesure en option
 
@@ -60,7 +60,7 @@ Pour les structures avec plusieurs bureaux, équipes internationales ou clientè
 
 ### Présentation du cabinet
 - Création d'un ou plusieurs cabinets (nom, description, image, adresse complète)
-- Contacts : email, téléphone, fax, LinkedIn, Twitter/X
+- Contacts : e-mail, téléphone, fax et réseaux sociaux (LinkedIn, X, Instagram, YouTube, Facebook…)
 
 ### Présentation de l'équipe
 - Profil individuel par avocat (nom, statut, biographie, photo)
@@ -92,9 +92,9 @@ Pour les structures avec plusieurs bureaux, équipes internationales ou clientè
 | Associés | 69 € HT | Cabinet avec équipe |
 | International | 99 € HT | Multi-cabinets |
 
-Tous les packs incluent : licence, hébergement, sécurité, responsive design, SEO, accessibilité RGAA4, conformité RGPD, maintenance et support.
+Tous les packs incluent : licence, hébergement, sécurité, responsive design, SEO, accessibilité (conçue selon le RGAA), respect du RGPD, maintenance et support.
 
-### Options (10 € HT/mois chacune)
+### Options (10 € HT par mois chacune)
 - **Images** : hébergement CDN avec stockage étendu
 - **Multilingue** : site en plusieurs langues
 - **Ventes aux enchères** : module de présentation de ventes immobilières
@@ -116,9 +116,33 @@ Migration d'un site WordPress vers Lawyerify.
 | Empreinte CO₂ | 21,8 kg/an | 9,58 kg/an (−56 %) |
 | Poids de la page | 1 880 Ko | 483 Ko (−74 %) |
 | Vitesse de chargement | standard | 2× plus rapide |
-| Sécurité | site piraté | aucune faille |
+| Sécurité | site piraté | plus de WordPress ni d'extensions à mettre à jour |
 
 **Témoignage :** L'équipe du cabinet souligne la simplicité de la gestion du contenu, l'absence de spam, et la sérénité apportée par la sécurité du site.
+
+## Étude de cas — Jeantet, cabinet d'avocats d'affaires indépendant (Paris)
+Migration d'un site WordPress (thème Enfold, extension WPML) vers Lawyerify, avec un design system signé le studio Bonhomme. Détail : https://www.lawyerify.io/etudes-de-cas/jeantet-migration-wordpress-hugo-lawyerify/
+
+| Indicateur (page d'accueil, mobile) | Avant (WordPress) | Après (Lawyerify) |
+|---|---|---|
+| Performance Google PageSpeed | 63 | 100 |
+| Données transférées | 5,2 Mo | 1,2 Mo (−77 %), vidéo d'accueil comprise |
+| JavaScript | 606 Ko | 80 Ko (−87 %) |
+| Temps d'affichage (Speed Index) | 9,8 s | 2,4 s (−76 %) |
+
+Mesures du 18 novembre 2026, médianes de trois tests. Le site est en français et en anglais (allemand et chinois à venir), administré avec Sveltia CMS.
+
+## Étude de cas — 14 Pyramides Notaires, office notarial (Paris)
+Migration d'un site WordPress vers Lawyerify, avec un design system signé le studio Bonhomme. Détail : https://www.lawyerify.io/etudes-de-cas/14-pyramides-notaires-migration-wordpress-lawyerify/
+
+| Indicateur (page d'accueil, mobile) | Avant (WordPress) | Après (Lawyerify) |
+|---|---|---|
+| Performance Google PageSpeed | 53 | 100 |
+| Données transférées | 4,5 Mo | 590 Ko (−87 %) |
+| JavaScript | 906 Ko | 5 Ko (−99 %) |
+| Temps d'affichage (Speed Index) | 7,2 s | 2,1 s (−71 %) |
+
+Mesures d'octobre 2026 (ancien site) et du 20 novembre 2026 (nouveau site). Le site est bilingue (français, anglais), administré avec Decap CMS.
 
 ## Sites de démonstration
 5 thèmes disponibles, chacun décliné en 4 versions :

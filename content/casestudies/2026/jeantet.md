@@ -6,7 +6,7 @@ slug: jeantet-migration-wordpress-hugo-lawyerify
 title: Jeantet
 description: Migration d’un site Wordpress vers Lawyerify pour un cabinet d’avocats d’affaires indépendant.
 seo:
-  title: Jeantet, migration d’un site Wordpress vers Hugo avec Lawyerify
+  title: "Jeantet : migration WordPress vers Lawyerify (Hugo)"
   image: https://res.cloudinary.com/uncinq/image/upload/v1795095996/share-migration-wordpress-to-lawyerify_m3lztk.png
   description: Migration d’un site Wordpress vers Hugo avec Lawyerify pour un cabinet d’avocats d’affaires indépendant. Sobriété, performance et accessibilité.
 image:

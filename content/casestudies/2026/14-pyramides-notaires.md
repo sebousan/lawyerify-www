@@ -6,6 +6,8 @@ slug: 14-pyramides-notaires-migration-wordpress-lawyerify
 title: 14 Pyramides Notaires
 description: Migration d’un site Wordpress vers Lawyerify pour un office notarial parisien.
 seo:
+  description: "Office notarial parisien : une page d’accueil 87 % plus légère et plus de trois fois plus rapide après migration de WordPress vers Lawyerify."
+  title: "14 Pyramides Notaires : migration WordPress vers Lawyerify (Hugo)"
   image: https://res.cloudinary.com/uncinq/image/upload/v1795095996/share-migration-wordpress-to-lawyerify_m3lztk.png
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1796223230/logo_mia858.svg

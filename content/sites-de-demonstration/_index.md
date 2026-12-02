@@ -3,6 +3,9 @@ isPage: true
 draft: false
 title: Sites de démonstration
 description: Liste des sites de démonstration
+seo:
+  title: "Sites de démonstration pour avocats"
+  description: "Testez en ligne cinq thèmes gratuits de site internet pour avocat, en version indépendant, associés, international ou avec tous les contenus."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116487/160.Movie-Time_mzfiqq.svg
 hero:

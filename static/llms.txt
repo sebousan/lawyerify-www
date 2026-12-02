@@ -1,8 +1,8 @@
 # Lawyerify - Création de sites Web pour avocats
 
-Lawyerify est une solution de création de sites Web haut de gamme, sécurisés et ultra-rapides, spécifiquement conçue pour les cabinets d'avocats. Architecture statique moderne (Hugo + Decap CMS), hébergée sur Netlify.
+Lawyerify est une solution de création de sites Web haut de gamme, sécurisés et ultra-rapides, spécifiquement conçue pour les cabinets d'avocats. Architecture statique moderne (Hugo + Sveltia CMS), hébergée sur Netlify.
 
-> Solution éco-conçue, accessible (RGAA4) et conforme au RGPD (sans cookie).
+> Solution éco-conçue, accessible (conçue selon le RGAA) et respectueuse du RGPD (sans cookie).
 
 ## Usages — Pour qui ?
 
@@ -18,8 +18,8 @@ Pour les structures multi-cabinets avec des équipes réparties sur plusieurs si
 ## Fonctionnalités Clés
 - **Espace de gestion (CMS)** : Orienté métier (cabinet, équipe, expertises, actualités, parutions).
 - **SEO & GEO Optimisé** : Référencement local et national pour être trouvé par les clients potentiels.
-- **Sécurité et Performance** : Sites statiques ultra-rapides (100/100 performance), sans failles serveur.
-- **Accessibilité RGAA4** : Inclusion numérique totale, score 100/100.
+- **Sécurité et Performance** : sites statiques sans base de données ni extension à mettre à jour, 100/100 en performance sur Google PageSpeed (mesures publiées dans les études de cas).
+- **Accessibilité** : site conçu selon le RGAA (lien d'évitement, navigation au clavier), 100/100 en accessibilité sur Google PageSpeed pour les sites mesurés.
 - **Eco-conception** : Faible empreinte carbone, sans scripts inutiles.
 - **RGPD** : Privacy by Design, aucun cookie.
 
@@ -28,7 +28,17 @@ Pour les structures multi-cabinets avec des équipes réparties sur plusieurs si
 - **Pack Associés** : 69 €/mois HT (cabinet avec équipe)
 - **Pack International** : 99 €/mois HT (cabinets avec plusieurs bureaux)
 - Installation à partir de 1 800 € HT (configuration complète incluse)
-- Options : images CDN, multilingue, ventes aux enchères, statistiques (10 €/mois chacune)
+- Options : images CDN, multilingue, ventes aux enchères, statistiques (10 € HT par mois chacune)
+
+## Études de cas (migrations depuis WordPress, chiffres mesurés avec Google Lighthouse)
+- [Jeantet, cabinet d'avocats d'affaires](https://www.lawyerify.io/etudes-de-cas/jeantet-migration-wordpress-hugo-lawyerify/) : page d'accueil 77 % de données en moins (1,2 Mo contre 5,2 Mo), affichage 4 fois plus rapide (2,4 s contre 9,8 s), PageSpeed mobile de 63 à 100, site en français et en anglais.
+- [14 Pyramides Notaires, office notarial parisien](https://www.lawyerify.io/etudes-de-cas/14-pyramides-notaires-migration-wordpress-lawyerify/) : 87 % de données en moins (590 Ko contre 4,5 Mo), affichage 3 fois plus rapide (2,1 s contre 7,2 s), PageSpeed mobile de 53 à 100, site bilingue.
+- [Le 52, cabinet d'avocats pénalistes (Paris)](https://www.lawyerify.io/etudes-de-cas/le-52-cabinet-davocats/) : site WordPress piraté remplacé par Lawyerify, deux fois plus rapide et deux fois moins énergivore.
+
+## Pages détaillées
+- Usages : [avocat indépendant](https://www.lawyerify.io/usages/creation-site-internet-avocat-independant/), [avocats associés](https://www.lawyerify.io/usages/creation-site-internet-avocats-associes/), [cabinet international](https://www.lawyerify.io/usages/creation-site-internet-cabinet-international-d-avocats/)
+- Fonctionnalités : [cabinet](https://www.lawyerify.io/les-fonctionnalites/cabinet/), [équipe](https://www.lawyerify.io/les-fonctionnalites/equipe/), [expertises](https://www.lawyerify.io/les-fonctionnalites/expertises/), [actualités et parutions](https://www.lawyerify.io/les-fonctionnalites/actualite-parutions/), [ventes immobilières](https://www.lawyerify.io/les-fonctionnalites/specificites-du-cabinet/)
+- Avantages : [sécurité](https://www.lawyerify.io/les-avantages/securite-maximale/), [éco-conception](https://www.lawyerify.io/les-avantages/eco-conception/), [accessibilité](https://www.lawyerify.io/les-avantages/accessible-a-tous/), [référencement](https://www.lawyerify.io/les-avantages/referencement-soigne/), [espace d'administration](https://www.lawyerify.io/les-avantages/cms-oriente-metier/), [infrastructure](https://www.lawyerify.io/les-avantages/infrastructure/)
 
 ## Contact
 - E-mail : lawyerify@uncinq.dev

@@ -3,6 +3,9 @@ isPage: true
 draft: false
 title: Tarifs et forfaits
 description: En fonction des besoins et de la taille du cabinet.
+seo:
+  title: "Tarifs création de site internet pour avocat"
+  description: "Pack Indépendant 39 € HT, Associés 69 € HT, International 99 € HT par mois. Installation à partir de 1 800 € HT, hébergement et maintenance inclus."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116894/398.Make-It-Rain_cad0hn.svg
 hero:

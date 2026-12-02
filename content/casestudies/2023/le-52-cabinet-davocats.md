@@ -5,6 +5,8 @@ date: 2023-07-02T19:34:08.410Z
 title: Le 52, cabinet d’avocats
 description: Migration d’un site Wordpress vers Lawyerify
 seo:
+  description: "Cabinet d’avocats pénalistes à Paris : son site WordPress piraté remplacé par Lawyerify, deux fois plus rapide et deux fois moins énergivore."
+  title: "Le 52 : migration WordPress vers Lawyerify (Hugo)"
   image: https://res.cloudinary.com/uncinq/image/upload/v1759149333/le52-share.png
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1796222664/logo-le52_netjus.svg

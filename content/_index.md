@@ -10,6 +10,8 @@ seo:
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116615/205.OK_zdg2ue.svg
 hero:
+  ui:
+    align: center
   surtitle: Lawyerify
   title: Créez un site internet sécurisé et ultra rapide pour votre cabinet d’avocats.
   image:
@@ -24,6 +26,7 @@ hero:
 blocks:
   - type: informations
     ui:
+      align: center
       column: 4
     heading:
       surtitle: Conception
