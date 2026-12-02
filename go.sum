@@ -22,7 +22,7 @@ github.com/orestbida/cookieconsent v3.3.0+incompatible h1:QmOH++JZIJizGRj5WInJbV
 github.com/orestbida/cookieconsent v3.3.0+incompatible/go.mod h1:8N46VI/40AwvzASJDpiwfbu6zylSzKSDZRUVNmVXLxw=
 github.com/sebousan/hugolify-content-uncinqify/v2 v2.0.0-20261202151556-c20952eba5d9 h1:2iBFbRi7sAGQBBIu+3wZrwAvnzmWfqEZniFp+yv7rCw=
 github.com/sebousan/hugolify-content-uncinqify/v2 v2.0.0-20261202151556-c20952eba5d9/go.mod h1:4ygIE+mgworMFwzhBRPjRQ0kSNaSO3+gyRlCxdXftp4=
-github.com/sebousan/hugolify-theme-uncinqify/v2 v2.3.1 h1:3Bovywyz6sd8owpHffwdUPYJbppvbTimJwPg1NsvgY8=
-github.com/sebousan/hugolify-theme-uncinqify/v2 v2.3.1/go.mod h1:yaQRH3lR6W9cOJm0IGFpkzHFyHi/aYaY3IvhaUEx10Q=
+github.com/sebousan/hugolify-theme-uncinqify/v2 v2.3.2 h1:ORde7Br1xC5Wen4pLFalI6oQP3L/G9f3CrIg/XFmFYg=
+github.com/sebousan/hugolify-theme-uncinqify/v2 v2.3.2/go.mod h1:yaQRH3lR6W9cOJm0IGFpkzHFyHi/aYaY3IvhaUEx10Q=
 github.com/simple-icons/simple-icons v0.0.0-20260607021030-c3777a7e48a5 h1:KMtcHeiD7TpsH/GQhibbHc1Nd8SB3p2VW6S3lCYk4Vs=
 github.com/simple-icons/simple-icons v0.0.0-20260607021030-c3777a7e48a5/go.mod h1:oOgUUt8yVYOso/wEBi2ojfZP2MU/xxiNccIpaE+jCvE=
