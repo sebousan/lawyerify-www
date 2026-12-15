@@ -20,8 +20,8 @@ github.com/midzer/tobii v3.2.1+incompatible h1:7OzFt5SKgpo1BROxIK6xHY99Odeg6z2pv
 github.com/midzer/tobii v3.2.1+incompatible/go.mod h1:ByXFkVm8ja2+TXT7L+lfkdEIeHW4IdWdsQO8zJ5mEqA=
 github.com/orestbida/cookieconsent v3.3.1+incompatible h1:AruYyQlZQV0WHjt/3SoRbnhPVfwwx9qzXVK6Y5oqiIU=
 github.com/orestbida/cookieconsent v3.3.1+incompatible/go.mod h1:8N46VI/40AwvzASJDpiwfbu6zylSzKSDZRUVNmVXLxw=
-github.com/sebousan/hugolify-content-uncinqify/v2 v2.0.0-20261215164242-e51ef795d397 h1:yYdXi/LqD8Xr7uut2j4AKqoou84R6DZa8Gz0rpK/Nxg=
-github.com/sebousan/hugolify-content-uncinqify/v2 v2.0.0-20261215164242-e51ef795d397/go.mod h1:4ygIE+mgworMFwzhBRPjRQ0kSNaSO3+gyRlCxdXftp4=
+github.com/sebousan/hugolify-content-uncinqify/v2 v2.0.0-20261215185653-3511b1d39b66 h1:t70A9Lev9CwTqqApVLP++0V17eX7zV6zVhqJvWQEa5c=
+github.com/sebousan/hugolify-content-uncinqify/v2 v2.0.0-20261215185653-3511b1d39b66/go.mod h1:4ygIE+mgworMFwzhBRPjRQ0kSNaSO3+gyRlCxdXftp4=
 github.com/sebousan/hugolify-theme-uncinqify/v2 v2.3.3 h1:75RYpQsen2UQuB8PFAAHdSplWm+ypiwASleNCAlLfH0=
 github.com/sebousan/hugolify-theme-uncinqify/v2 v2.3.3/go.mod h1:yaQRH3lR6W9cOJm0IGFpkzHFyHi/aYaY3IvhaUEx10Q=
 github.com/simple-icons/simple-icons v0.0.0-20260607021030-c3777a7e48a5 h1:KMtcHeiD7TpsH/GQhibbHc1Nd8SB3p2VW6S3lCYk4Vs=

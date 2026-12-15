@@ -14,7 +14,7 @@ require (
 	github.com/lucide-icons/lucide v0.265.1-0.20261215061914-be85796d945d // indirect
 	github.com/midzer/tobii v3.2.1+incompatible // indirect
 	github.com/orestbida/cookieconsent v3.3.1+incompatible // indirect
-	github.com/sebousan/hugolify-content-uncinqify/v2 v2.0.0-20261215164242-e51ef795d397 // indirect
+	github.com/sebousan/hugolify-content-uncinqify/v2 v2.0.0-20261215185653-3511b1d39b66 // indirect
 	github.com/sebousan/hugolify-theme-uncinqify/v2 v2.3.3 // indirect
 	github.com/simple-icons/simple-icons v0.0.0-20260607021030-c3777a7e48a5 // indirect
 )
