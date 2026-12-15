@@ -1,0 +1,175 @@
+# /llms-full.txt: this body, then the text of every page of the site
+body: |-
+  # Lawyerify - Documentation Complète pour LLM
+
+  ## Présentation
+  Lawyerify permet aux avocats de disposer d'un site Web professionnel, performant et conforme aux exigences déontologiques et légales (RGPD). La solution repose sur une architecture statique moderne privilégiant la rapidité, la sécurité et l'accessibilité.
+
+  ## Détails Techniques
+  - **Framework** : Hugo (générateur de site statique)
+  - **CMS** : Sveltia CMS (gestion de contenu simplifiée et orientée métier, depuis un navigateur)
+  - **Hébergement** : Netlify (CDN mondial, haute disponibilité)
+  - **Eco-conception** : Faible émission de carbone, sans scripts inutiles
+  - **Accessibilité** : site conçu selon le RGAA (lien d'évitement, navigation au clavier), 100/100 en accessibilité sur Google PageSpeed pour les sites mesurés
+  - **RGPD** : Privacy by Design, aucun cookie, données hébergées en Europe
+  - **Thèmes** : 5 thèmes graphiques disponibles, design sur mesure en option
+
+  ## Usages : pour qui ?
+
+  ### Cabinet d'avocat indépendant
+  Pour un avocat exerçant seul qui souhaite une présence en ligne sérieuse et professionnelle.
+
+  **Ce que le site permet de présenter :**
+  - Le parcours et la biographie de l'avocat
+  - Les compétences et domaines d'expertise juridique (droit pénal, droit du travail, droit de la famille, etc.)
+  - Les actualités, articles de fond et parutions presse
+  - Les coordonnées et formulaire de contact
+
+  **Bénéfices clés :**
+  - Attirer de nouveaux clients via le SEO local et national
+  - Inspirer confiance avec un site sécurisé et professionnel
+  - Gérer le contenu soi-même via le CMS sans compétence technique
+
+  ### Cabinet d'avocats associés
+  Pour les cabinets regroupant plusieurs associés, collaborateurs ou juristes.
+
+  **Ce que le site permet de présenter :**
+  - La présentation et l'histoire du cabinet
+  - Les profils individuels de chaque membre de l'équipe (associés, collaborateurs, juristes, administratif)
+  - Les expertises collectives et celles propres à chaque avocat
+  - Les actualités et parutions du cabinet
+
+  **Bénéfices clés :**
+  - Renforcer l'image de marque collective du cabinet
+  - Valoriser chaque membre de l'équipe avec un profil lié à ses expertises
+  - Faciliter la prise de contact avec la bonne personne
+
+  ### Cabinet international d'avocats
+  Pour les structures avec plusieurs bureaux, équipes internationales ou clientèle étrangère.
+
+  **Ce que le site permet de présenter :**
+  - Plusieurs cabinets/bureaux avec adresses et contacts distincts
+  - Des équipes réparties sur plusieurs sites géographiques
+  - Une expertise internationale et une présence mondiale
+  - Un site multilingue (option)
+
+  **Bénéfices clés :**
+  - Gérer depuis un seul CMS plusieurs entités géographiques
+  - Attirer des clients internationaux grâce au support multilingue
+  - Afficher une présence globale tout en restant accessible localement
+
+  ## Fonctionnalités du CMS
+
+  ### Présentation du cabinet
+  - Création d'un ou plusieurs cabinets (nom, description, image, adresse complète)
+  - Contacts : e-mail, téléphone, fax et réseaux sociaux (LinkedIn, X, Instagram, YouTube, Facebook…)
+
+  ### Présentation de l'équipe
+  - Profil individuel par avocat (nom, statut, biographie, photo)
+  - Statuts disponibles : Associé, Collaborateur, Juriste, Administratif
+  - Association à des expertises spécifiques et à un bureau
+
+  ### Compétences et expertises
+  - Pages dédiées par domaine de droit (droit pénal, droit du travail, droit de la famille, etc.)
+  - Contenu riche optimisé pour le SEO
+
+  ### Actualités et parutions
+  - Articles de blog avec auteur, catégorie et tags
+  - Revue de presse : source, lien, date de publication, personnes associées
+
+  ### Spécificités (module ventes immobilières)
+  - Présentation de ventes aux enchères immobilières
+  - Dates de visite, date de vente, lieu, galerie photos
+  - Documents joints : PV, DTT, cahier des charges
+
+  ## Tarifs
+
+  ### Frais d'installation
+  À partir de **1 800 € HT**, qui inclut : configuration complète, mise en place du thème, personnalisation, configuration du domaine.
+
+  ### Abonnements mensuels
+  | Pack | Prix/mois | Pour qui |
+  |---|---|---|
+  | Indépendant | 39 € HT | Avocat exerçant seul |
+  | Associés | 69 € HT | Cabinet avec équipe |
+  | International | 99 € HT | Multi-cabinets |
+
+  Tous les packs incluent : licence, hébergement, sécurité, responsive design, SEO, accessibilité (conçue selon le RGAA), respect du RGPD, maintenance et support.
+
+  ### Options (10 € HT par mois chacune)
+  - **Images** : hébergement CDN avec stockage étendu
+  - **Multilingue** : site en plusieurs langues
+  - **Ventes aux enchères** : module de présentation de ventes immobilières
+  - **Statistiques** : analytics Plausible (RGPD, données hébergées en Europe)
+
+  ### Design sur mesure
+  5 thèmes gratuits disponibles. Une identité visuelle sur mesure est possible en option (nécessite un graphiste).
+
+  ## Valeur Ajoutée SEO & GEO
+  Lawyerify optimise le référencement local (GEO) pour permettre aux cabinets d'être trouvés par leurs clients potentiels dans leur zone géographique, tout en assurant une visibilité nationale sur leurs expertises spécifiques.
+
+  ## Étude de cas : Le 52, cabinet d'avocats (Paris)
+  Migration d'un site WordPress vers Lawyerify.
+
+  | Indicateur | Avant (WordPress) | Après (Lawyerify) |
+  |---|---|---|
+  | Performance | 87 % | 100 % |
+  | Accessibilité | 62 % | 100 % |
+  | Empreinte CO₂ | 21,8 kg/an | 9,58 kg/an (−56 %) |
+  | Poids de la page | 1 880 Ko | 483 Ko (−74 %) |
+  | Vitesse de chargement | standard | 2× plus rapide |
+  | Sécurité | site piraté | plus de WordPress ni d'extensions à mettre à jour |
+
+  **Témoignage :** L'équipe du cabinet souligne la simplicité de la gestion du contenu, l'absence de spam, et la sérénité apportée par la sécurité du site.
+
+  ## Étude de cas : Jeantet, cabinet d'avocats d'affaires indépendant (Paris)
+  Migration d'un site WordPress (thème Enfold, extension WPML) vers Lawyerify, avec un design system signé le studio Bonhomme. Détail : https://www.lawyerify.io/etudes-de-cas/jeantet-migration-wordpress-hugo-lawyerify/
+
+  | Indicateur (page d'accueil, mobile) | Avant (WordPress) | Après (Lawyerify) |
+  |---|---|---|
+  | Performance Google PageSpeed | 63 | 100 |
+  | Données transférées | 5,2 Mo | 1,2 Mo (−77 %), vidéo d'accueil comprise |
+  | JavaScript | 606 Ko | 80 Ko (−87 %) |
+  | Temps d'affichage (Speed Index) | 9,8 s | 2,4 s (−76 %) |
+
+  Mesures du 18 novembre 2026, médianes de trois tests. Le site est en français et en anglais (allemand et chinois à venir), administré avec Sveltia CMS.
+
+  ## Étude de cas : 14 Pyramides Notaires, office notarial (Paris)
+  Migration d'un site WordPress vers Lawyerify, avec un design system signé le studio Bonhomme. Détail : https://www.lawyerify.io/etudes-de-cas/14-pyramides-notaires-migration-wordpress-lawyerify/
+
+  | Indicateur (page d'accueil, mobile) | Avant (WordPress) | Après (Lawyerify) |
+  |---|---|---|
+  | Performance Google PageSpeed | 53 | 100 |
+  | Données transférées | 4,5 Mo | 590 Ko (−87 %) |
+  | JavaScript | 906 Ko | 5 Ko (−99 %) |
+  | Temps d'affichage (Speed Index) | 7,2 s | 2,1 s (−71 %) |
+
+  Mesures d'octobre 2026 (ancien site) et du 20 novembre 2026 (nouveau site). Le site est bilingue (français, anglais), administré avec Decap CMS.
+
+  ## Sites de démonstration
+  5 thèmes disponibles, chacun décliné en 4 versions :
+  - Avocat indépendant
+  - Cabinet associés
+  - Cabinet international
+  - Version complète (tous les contenus possibles)
+
+  Tous les sites de démonstration sont accessibles et testables en ligne : [Sites de démonstration](https://www.lawyerify.io/sites-de-demonstration/)
+
+  ## Création du site : les étapes
+  1. Premier échange et démonstration de la solution.
+  2. Devis : pack, options et délais. Les travaux commencent après son acceptation et le versement de l'acompte.
+  3. Installation : thème Lawyerify avec le logo, les couleurs et les typographies du cabinet, configuration de l'espace d'administration et du nom de domaine.
+  4. Validation : le cabinet découvre son site sur une adresse de prévisualisation et dispose de 8 jours ouvrés pour signaler par écrit ce qui ne correspond pas au devis.
+  5. Mise en ligne sur le nom de domaine du cabinet. L'abonnement couvre ensuite l'hébergement, la maintenance et le support technique (par e-mail, les jours ouvrés).
+
+  ## Contact
+  Lawyerify est développé par Un Cinq (EURL), à Bordeaux (France).
+  - E-mail : lawyerify@uncinq.dev
+  - Téléphone : +33 6 78 85 86 04
+  - Page contact (démonstration, devis, questions) : https://www.lawyerify.io/contact/
+
+  ## Texte des pages
+
+  Le texte de chaque page de https://www.lawyerify.io/ suit, FAQ comprises.
+sections:
+  - /

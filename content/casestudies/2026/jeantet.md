@@ -91,7 +91,7 @@ blocks:
         Google Lighthouse, un outil open source, mesure la qualité des pages Web. Voici, ci-dessous, {{<  blank_link text=`le résultat sur Google PageSpeed` link=`https://res.cloudinary.com/uncinq/image/upload/v1795166316/3qnbqz2sij-pagespeed-fullpage_crvs7v.png` >}} de la page d’accueil sur mobile, mesuré le 16 novembre 2026.
 
 
-        Les données réelles des visiteurs, collectées par Chrome sur les 28 derniers jours, vont dans le même sens : le site échoue à l’évaluation des [Core Web Vitals](/nos-articles/comprendre-les-core-web-vitals-signaux-web-essentiels-de-google/) de Google. Le plus grand élément de la page met 4,1 s à s’afficher, quand Google recommande moins de 2,5 s.
+        Les données réelles des visiteurs, collectées par Chrome sur les 28 derniers jours, vont dans le même sens : le site échoue à l’évaluation des [Core Web Vitals](https://uncinq.dev/nos-articles/comprendre-les-core-web-vitals-signaux-web-essentiels-de-google/) de Google. Le plus grand élément de la page met 4,1 s à s’afficher, quand Google recommande moins de 2,5 s.
     show_color: true
     show_gauge: true
     items:
